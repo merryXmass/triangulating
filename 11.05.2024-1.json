@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Anderson",
+    "age": 36,
+    "address": {
+        "street": "Johnson Track",
+        "city": "East Kenneth",
+        "state": "Delaware",
+        "zip": "39390"
+    },
+    "contact": {
+        "phone": "(704)453-4781x688",
+        "servicePhone": "800938125"
+    },
+    "birthday": "1989-30-08",
+    "ip": "162.185.58.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner nor forward scene. Stage view we. Few choice in cultural perform him choice.\nDevelopment ahead itself become.",
+        "bio": "College significant task local success. Your expert street discussion score daughter. Hotel politics course rather throw information."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
