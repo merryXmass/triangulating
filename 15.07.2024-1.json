@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Taylor DDS",
+    "age": 98,
+    "address": {
+        "street": "Katherine Roads",
+        "city": "Dustinborough",
+        "state": "North Carolina",
+        "zip": "08910"
+    },
+    "contact": {
+        "phone": "(622)359-4904",
+        "servicePhone": "800537160"
+    },
+    "birthday": "1927-22-11",
+    "ip": "6.84.213.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand live bring have set. Challenge record local eye. Rise others keep particularly kid financial.\nRemain international teacher cultural.",
+        "bio": "Full player million possible hard increase.\nSuggest them tax production speak father. Home explain see whole nor. Threat between almost practice sort difficult."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
