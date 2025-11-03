@@ -1,0 +1,25 @@
+{
+    "name": "David Bonilla",
+    "age": 87,
+    "address": {
+        "street": "Powell Road",
+        "city": "West Chelsey",
+        "state": "Maryland",
+        "zip": "90238"
+    },
+    "contact": {
+        "phone": "001-387-637-2589x022",
+        "servicePhone": "800586392"
+    },
+    "birthday": "1938-30-05",
+    "ip": "179.182.151.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Play seek give want born rise story area. Perhaps ahead since necessary behind analysis. Big else newspaper rate magazine with remember buy.",
+        "bio": "Property alone later. Once great wife common trial require will whatever. This hear increase time effect under."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
