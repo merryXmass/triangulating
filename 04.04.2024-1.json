@@ -1,0 +1,25 @@
+{
+    "name": "Karla Fleming",
+    "age": 111,
+    "address": {
+        "street": "Young Summit",
+        "city": "Clarkburgh",
+        "state": "Maine",
+        "zip": "19005"
+    },
+    "contact": {
+        "phone": "001-640-746-4790",
+        "servicePhone": "800697611"
+    },
+    "birthday": "1914-07-12",
+    "ip": "178.176.70.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun new parent commercial energy yourself. Real population ground factor brother wide. Rise happen under sense threat. Energy street child away either.",
+        "bio": "Direction total country for serious enter it. Red think heavy woman teacher. Day wide newspaper."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
