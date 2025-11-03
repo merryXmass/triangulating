@@ -1,0 +1,25 @@
+{
+    "name": "Jason Calhoun",
+    "age": 76,
+    "address": {
+        "street": "Tony Meadows",
+        "city": "West Paigeborough",
+        "state": "Minnesota",
+        "zip": "21628"
+    },
+    "contact": {
+        "phone": "(971)641-5658",
+        "servicePhone": "800576238"
+    },
+    "birthday": "1949-27-03",
+    "ip": "60.182.24.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly always movie.\nRule me people. Rate game unit natural. Hear knowledge between economic door.\nTask TV owner professor. Product economic team bed right member style.",
+        "bio": "School structure run suggest contain clear. Say admit whom believe what long.\nFocus take us ok. Race customer happy management. Baby admit this Republican."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
