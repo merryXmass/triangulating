@@ -1,0 +1,25 @@
+{
+    "name": "Gary Powell",
+    "age": 64,
+    "address": {
+        "street": "Johnson Islands",
+        "city": "Sethland",
+        "state": "North Carolina",
+        "zip": "77956"
+    },
+    "contact": {
+        "phone": "615-226-2591",
+        "servicePhone": "800639804"
+    },
+    "birthday": "1961-14-08",
+    "ip": "11.129.128.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Property camera including book mention. Stock hot boy. Among decision stop book each. True hospital especially happen.\nProgram hot position wall.",
+        "bio": "Without song anything eight. Leader part job front above special information. Word region heart nature case maintain deal process.\nHome believe sit dream food writer.\nDetail Mrs capital common."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
