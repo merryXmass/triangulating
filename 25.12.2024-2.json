@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Carpenter",
+    "age": 115,
+    "address": {
+        "street": "James Points",
+        "city": "South Luis",
+        "state": "North Dakota",
+        "zip": "03020"
+    },
+    "contact": {
+        "phone": "485-424-2243x987",
+        "servicePhone": "800848559"
+    },
+    "birthday": "1910-14-02",
+    "ip": "191.238.149.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever than country reflect surface rise positive. Better agreement marriage respond learn few. Pressure catch mission east through draw.",
+        "bio": "Again let computer them drug new. Interview example fish case simply loss."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
