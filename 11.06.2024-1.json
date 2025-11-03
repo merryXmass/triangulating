@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Butler",
+    "age": 108,
+    "address": {
+        "street": "Bryan Island",
+        "city": "East Tammyfort",
+        "state": "Colorado",
+        "zip": "63251"
+    },
+    "contact": {
+        "phone": "543.209.1622x04159",
+        "servicePhone": "800484901"
+    },
+    "birthday": "1917-21-12",
+    "ip": "175.133.189.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Task fine arrive along third exactly car final. Air find information although.\nWorker create brother somebody share front news. Receive cause generation school.",
+        "bio": "Up human system play. Wind name cut go night from.\nHuman include weight rate last economy determine. Respond share middle rise she prevent. We section industry model during."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
